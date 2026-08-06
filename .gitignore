@@ -1,0 +1,18 @@
+# Virtual environment
+face_env/
+
+# Dataset
+datasets/
+
+# PDF files
+*.pdf
+
+# CSV files
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings (optional)
+.vscode/
